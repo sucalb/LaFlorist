@@ -1,4 +1,4 @@
-/* Gánh Hoa – dữ liệu cửa hàng (sinh tự động từ bảng sản phẩm, ảnh chụp thật tại tiệm) */
+/* Lá Florist – dữ liệu cửa hàng (sinh tự động từ bảng sản phẩm, ảnh chụp thật tại tiệm) */
 window.HH = {
  "danhMuc": [
   {

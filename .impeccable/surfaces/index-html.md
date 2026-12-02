@@ -5,7 +5,7 @@ primary_target: "index.html"
 related_targets: ["bo-hoa.html","san-pham.html","gio-hang.html","thanh-toan.html","tim-kiem.html"]
 ---
 
-# Surface: Gánh Hoa storefront (index.html and the shop pages built from the same template)
+# Surface: Lá Florist storefront (index.html and the shop pages built from the same template)
 
 Scope: home page (Persuade) plus category, product, search, cart and checkout pages (Operate), one Dreamweaver template.
 Audience: young gift buyers ordering for someone today; office staff ordering opening-day stands a day ahead (equal weight).

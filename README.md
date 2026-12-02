@@ -1,12 +1,12 @@
-# Gánh Hoa
+# Lá Florist
 
 Website kinh doanh hoa tươi – Bài tập lớn **Thiết kế và triển khai website TMĐT (EC21)**, **đề số 2311**.
 
-Demo: https://sucalb.github.io/GanhHoa/
+Demo: https://sucalb.github.io/LaFlorist/
 
 ## Công cụ
-- **Photoshop:** logo Gánh Hoa (2 bản), 2 con dấu bưu điện, con tem hero, bản thiết kế 14 trang (PSD nhiều layer).
-- **Dreamweaver:** Template `Templates/ganh-hoa.dwt` với 3 vùng sửa được `doctitle`, `head`, `content`.
+- **Photoshop:** logo Lá Florist (2 bản), 2 con dấu bưu điện, con tem hero, bản thiết kế 14 trang (PSD nhiều layer).
+- **Dreamweaver:** Template `Templates/la-florist.dwt` với 3 vùng sửa được `doctitle`, `head`, `content`.
 - HTML, CSS, JavaScript thuần (không thư viện), dữ liệu lưu bằng localStorage.
 
 ## Sơ đồ trang (độ sâu 5 mức)
@@ -27,8 +27,8 @@ tim-kiem.html?q=...&dip=...        Tìm kiếm, tìm theo dịp
 ## Chức năng
 - Lọc theo màu, giá, dịp; sắp xếp; tìm kiếm không dấu có gợi ý.
 - Chi tiết: nhiều ảnh, phóng to, chọn kích cỡ, quà tặng kèm, số lượng; sản phẩm vừa xem.
-- Giỏ hàng: ngăn kéo + trang riêng, sửa/xóa, mã `GANHHOA10`, `YEUHOA50`, `FREESHIP`.
+- Giỏ hàng: ngăn kéo + trang riêng, sửa/xóa, mã `LAFLORIST10`, `YEUHOA50`, `FREESHIP`.
 - Đặt hoa: người gửi/nhận, quận (tính phí giao), ngày + khung giờ, hỏa tốc, lời nhắn thiệp có xem trước, COD/chuyển khoản/MoMo.
 - Hiệu ứng: màn chờ, hero “mở cửa hiên” khi cuộn, chữ hiện từng từ, chồng thẻ kéo thả, cuộn ngang, hoa bay vào giỏ, chuyển trang, hoa rơi khi đặt xong.
 
-Ảnh hoa: ảnh chụp thật do khách cung cấp. Tên tiệm “Gánh Hoa” là giả định cho bài tập.
+Ảnh hoa: ảnh chụp thật do khách cung cấp. Tên tiệm “Lá Florist” là giả định cho bài tập.

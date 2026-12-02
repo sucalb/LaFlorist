@@ -1,4 +1,4 @@
-/* ===== Gánh Hoa – shop.js =====
+/* ===== Lá Florist – shop.js =====
  * Giỏ hàng (localStorage), tìm kiếm gợi ý, banner trượt, popup thêm giỏ
  * và xử lý riêng từng trang theo main#page[data-page].
  */
@@ -64,7 +64,7 @@
   };
   var FREE = 800000;
   var COUPONS = {
-    GANHHOA10: { t: "Giảm 10% (tối đa 150.000đ)", min: 0, calc: function (s) { return Math.min(150000, Math.round(s * .1 / 1000) * 1000); } },
+    LAFLORIST10: { t: "Giảm 10% (tối đa 150.000đ)", min: 0, calc: function (s) { return Math.min(150000, Math.round(s * .1 / 1000) * 1000); } },
     YEUHOA50: { t: "Giảm 50.000đ cho đơn từ 800.000đ", min: 800000, calc: function () { return 50000; } },
     FREESHIP: { t: "Miễn phí giao hoa", min: 0, ship: true, calc: function () { return 0; } }
   };
@@ -143,7 +143,7 @@
       nf.addEventListener("submit", function (e) {
         e.preventDefault();
         var v = nf.email.value.trim(), ok = /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(v);
-        $("#newsMsg").textContent = ok ? "Đã ghi nhận. Mã GANHHOA10 sẽ gửi tới " + v + "." : "Email không hợp lệ, vui lòng kiểm tra lại.";
+        $("#newsMsg").textContent = ok ? "Đã ghi nhận. Mã LAFLORIST10 sẽ gửi tới " + v + "." : "Email không hợp lệ, vui lòng kiểm tra lại.";
         if (ok) { var list = store.get("gh_tin", []); list.push(v); store.set("gh_tin", list); nf.reset(); }
       });
       var here = location.pathname.split("/").pop() || "index.html";
@@ -219,7 +219,7 @@
 
     product: function () {
       var p = byMa(qs("ma")) || D.sanPham[0], cat = catOf(p.loai), d = pct(p);
-      document.title = p.ten + " – Gánh Hoa";
+      document.title = p.ten + " – Lá Florist";
       $("#crumb").innerHTML = '<a href="index.html">Trang chủ</a><a href="' + cat.trang + '">' + cat.ten + "</a>" + esc(p.ten);
       var main = $("#mainImg"), box = $("#galMain");
       main.src = IMG + p.anh[0]; main.alt = p.ten;
@@ -309,7 +309,7 @@
         (off ? '<div class="row"><span>Mã ' + code + '</span><span class="num">-' + money(off) + "</span></div>" : "") +
         '<form class="coupon" id="cpForm"><input id="cp" placeholder="Mã giảm giá" value="' + esc(code) + '" aria-label="Mã giảm giá"><button type="submit">Áp dụng</button></form>' +
         '<p class="cmsg ' + (res ? (res.ok ? "ok" : "bad") : "") + '" role="status">' + (res ? res.msg : "") + "</p>" +
-        '<p class="hint">Mã đang có: <button type="button" data-code="GANHHOA10">GANHHOA10</button>, <button type="button" data-code="YEUHOA50">YEUHOA50</button>, <button type="button" data-code="FREESHIP">FREESHIP</button></p>' +
+        '<p class="hint">Mã đang có: <button type="button" data-code="LAFLORIST10">LAFLORIST10</button>, <button type="button" data-code="YEUHOA50">YEUHOA50</button>, <button type="button" data-code="FREESHIP">FREESHIP</button></p>' +
         '<div class="row row--total"><span>Cộng</span><span>' + money(sub - off) + '</span></div><p class="hint">Phí giao tính theo quận ở bước sau.</p>' +
         '<a class="btn btn-red btn-block" href="thanh-toan.html" style="margin-top:14px">Viết bưu thiếp và đặt hoa</a></aside></div>';
       var apply = function (c) { store.set("gh_ma", c.trim().toUpperCase()); Pages.cart(); };

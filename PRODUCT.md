@@ -16,7 +16,7 @@ Two buyer groups, weighted equally (confirmed): (1) young people ordering a gift
 
 ## Product Purpose
 
-Gánh Hoa is a fresh-flower shop in Hà Nội (Tây Hồ). The website lets a customer browse real arrangements, filter by occasion/colour/price, add options (size, card, chocolate, teddy), choose delivery date and time slot, write the card message, and place the order (COD, bank transfer, MoMo). Success: a buyer finds a suitable arrangement and completes checkout in a few minutes on a phone.
+Lá Florist is a fresh-flower shop in Hà Nội (Tây Hồ). The website lets a customer browse real arrangements, filter by occasion/colour/price, add options (size, card, chocolate, teddy), choose delivery date and time slot, write the card message, and place the order (COD, bank transfer, MoMo). Success: a buyer finds a suitable arrangement and completes checkout in a few minutes on a phone.
 
 Academic context: assignment "Thiết kế và triển khai website TMĐT (EC21)", đề 2311 – Website kinh doanh hoa tươi, Trường ĐH Mở Hà Nội. Required: depth ≥ 4 levels (home → category → detail → cart), ≥ 5 main category pages each with detail pages, flows view/search/add to cart/checkout.
 
@@ -38,7 +38,7 @@ Orders mostly placed on phones; delivery inside Hà Nội in 2 hours, or in a ch
 
 ## Brand Commitments
 
-- Name: **Gánh Hoa** (chosen by the user; replaces the working name "Hiên Hoa"). Name evokes the Hà Nội street vendor's flower carrying pole / bicycle loaded with flowers.
+- Name: **Lá Florist** (chosen by the client; replaces Gánh Hoa / Hiên Hoa working names).
 - rooms in bloom (roomsinbloom.vn) was sent by the client as a quality reference only, not binding (confirmed).
 - The client rejected a previous version as "looks AI-made" (cream ground, italic serif display, portal hero, eyebrow labels, scroll-reveal everything).
 
