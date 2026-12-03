@@ -3,7 +3,7 @@
 World: **Bưu thiếp Hà Nội** (seed:1fad2b1fed79ec4c). Every order is a postcard; the arrangement is the stamp.
 
 ## Tokens
-- Ink colours (two only): ultramarine `#1d3aa8` (fields, headings, frames), vermilion `#cf3816` (prices/denominations, primary buttons, postmarks, active state).
+- Ink colours (two only): hồng hường `#c2185b` (fields, headings, frames), đỏ mận `#6e1a3a` (prices/denominations, primary buttons, postmarks, active state).
 - Paper `#ffffff`, text `#12152b`, muted `#474b6b`, tint `#e8ecfa`, rule `rgba(29,58,168,.2)`.
 - Airmail edge: repeating -45deg red/white/blue/white stripes (header bottom, footer top, postcards).
 - Type: Barlow Condensed 700–800 uppercase (display, denominations), Be Vietnam Pro 400–700 (text), Patrick Hand (card message only).
